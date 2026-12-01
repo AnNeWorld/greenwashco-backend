@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.local
+.env.production
+dist/
+build/
+uploads/
+socket-server/
+difwa-water-firebase-adminsdk-fbsvc-f73db218a2.json
+seed_wallet_500.js
+add_500_8840366756.js

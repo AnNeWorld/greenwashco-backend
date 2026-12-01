@@ -1,0 +1,107 @@
+================================================================
+  GREENWASHCO — SEEDED CREDENTIALS & TEST DATA
+================================================================
+
+----------------------------------------------------------------
+  ADMIN
+----------------------------------------------------------------
+  Email     : admin@greenwashco.in
+  Password  : password123
+  Role      : System Administrator (ALL permissions)
+
+----------------------------------------------------------------
+  LAUNDRY SHOP RETAILERS  (password: 123456)
+----------------------------------------------------------------
+  Shop                      | Email                          | Location             | Services                        | Capacity    | Machines | Rating
+  --------------------------|--------------------------------|----------------------|---------------------------------|-------------|----------|-------
+  Pristine Wash & Fold      | pristine@greenwashco.in        | MG Road, 226001      | Wash & Fold, Iron Only, Express | 80 kg/day   | 4        | 4.7 ⭐
+  FreshPress Studio         | freshpress@greenwashco.in      | Hazratganj, 226001   | Dry Clean, Iron Only            | 50 kg/day   | 2        | 4.5 ⭐
+  GreenClean Express        | greenclean@greenwashco.in      | Gomti Nagar, 226010  | All 4 services                  | 120 kg/day  | 6        | 4.8 ⭐
+  SteamCraft Premium        | steamcraft@greenwashco.in      | Aliganj, 226024      | All + Premium Care              | 90 kg/day   | 5        | 4.6 ⭐
+  QuickFold Hub             | quickfold@greenwashco.in       | Indira Nagar, 226016 | Wash & Fold, Iron Only          | 60 kg/day   | 3        | 4.3 ⭐
+  Royal Dryclean            | royal@greenwashco.in           | Vikas Nagar, 226022  | Dry Clean, Premium Care         | 40 kg/day   | 2        | 4.9 ⭐
+
+----------------------------------------------------------------
+  CUSTOMERS  (password: password123)
+----------------------------------------------------------------
+  Name          | Email               | Phone
+  --------------|---------------------|------------
+  Rohit Sharma  | rohit@example.com   | 9000000001
+  Priya Patel   | priya@example.com   | 9000000002
+  Amit Kumar    | amit@example.com    | 9000000003
+
+================================================================
+  SERVICE CATEGORIES
+================================================================
+  1. Wash & Fold
+  2. Dry Cleaning
+  3. Ironing
+  4. Express Wash
+  5. Premium Care
+
+================================================================
+  SUBSCRIPTION PLANS
+================================================================
+  Plan             | Price      | Frequency  | Service         | Discount
+  -----------------|------------|------------|-----------------|--------
+  Basic Laundry    | FREE       | Weekly     | Wash & Fold     | —
+  Fresh Weekly     | ₹699/mo    | Weekly     | Wash + Iron     | 10%
+  Dry Clean Pro    | ₹1,299/mo  | Bi-Weekly  | Dry Clean+Press | 15%
+
+================================================================
+  SERVICE PRICING  (per garment / per kg)
+================================================================
+  Service / Item                  | Price
+  --------------------------------|-------
+  Wash & Fold (per kg)            | ₹69
+  Wash & Iron (per kg)            | ₹99
+  Steam Ironing (per piece)       | ₹15
+  Express Wash & Fold (<12h)      | ₹129
+  Shirt Dry Cleaning              | ₹99
+  Jeans Dry Cleaning              | ₹119
+  Suit Dry Cleaning               | ₹299
+  Silk Saree Dry Clean            | ₹249
+  Premium Designer Outfit Care    | ₹499
+
+================================================================
+  PER-GARMENT PRICES
+================================================================
+  Garment          | Price
+  -----------------|-------
+  T-Shirt          | ₹40
+  Shirt            | ₹50
+  Sleeveless Top   | ₹45
+  Skirt            | ₹60
+  Polo Shirt       | ₹50
+  Suit (2-piece)   | ₹150
+  Jeans            | ₹60
+  Salwar Kameez    | ₹80
+  Saree            | ₹120
+  Jacket / Coat    | ₹200
+
+================================================================
+  PRICE MATRIX  (6 shops × 7 garments × 5 services)
+================================================================
+  Garments : T-Shirt, Shirt, Sleeveless, Skirt, Polo, Suit, Jean
+  Services : Wash & Fold, Dry Clean, Iron Only, Wash & Iron, Express
+  Note     : Express price = base price × 1.5
+
+  Garment     | Wash & Fold | Dry Clean | Iron Only | Wash & Iron | Express
+  ------------|-------------|-----------|-----------|-------------|--------
+  T-Shirt     | ₹40         | ₹90       | ₹15       | ₹55         | ₹80
+  Shirt       | ₹50         | ₹99       | ₹15       | ₹65         | ₹90
+  Sleeveless  | ₹45         | ₹85       | ₹12       | ₹55         | ₹80
+  Skirt       | ₹60         | ₹110      | ₹20       | ₹75         | ₹100
+  Polo        | ₹50         | ₹95       | ₹15       | ₹65         | ₹90
+  Suit        | ₹150        | ₹299      | ₹50       | ₹199        | ₹250
+  Jean        | ₹60         | ₹119      | ₹20       | ₹80         | ₹110
+
+================================================================
+  ONE-OFF PATCH  (scratch/seed_address.mjs)
+================================================================
+  Customer Phone : 7800730969
+  Address Added  : Vibhav Khand 4, Gomti Nagar, Lucknow — 226010
+  Coordinates    : 26.8610, 81.0210
+  Purpose        : Testing proximity to nearby retailer
+
+================================================================
